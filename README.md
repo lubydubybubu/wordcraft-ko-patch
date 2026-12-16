@@ -9,7 +9,7 @@ git clone --branch v0.6.1 https://github.com/storytold/wordcraft.git && cd wordc
 git apply ../wordcraft-ko-patch/patches/wordcraft-v0.6.1-ko.patch
 ```
 Then build as upstream documents (release builds embed fonts with `CRAFT_FONTS_DIR`).
-Unofficial Windows cross-build: see [artcraft-ko-toolkit](../artcraft-ko-toolkit).
+Unofficial Windows cross-build: see [artcraft-ko-toolkit](https://github.com/lubydubybubu/artcraft-ko-toolkit).
 
 ## What it changes
 Korean catalog ported from storytold/wordcraft PR #1070 (pechnikov2026-star), 34 entries reworded to Word Korean terms, 16 added; Hangul-capable CJK face first.
